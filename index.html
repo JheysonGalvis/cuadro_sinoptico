@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cuadro Sinóptico - Planeación Educativa</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#eef7ff,#f7f2ff,#fff7ef);
+    color:#2d3436;
+    padding:40px;
+    overflow-x:auto;
+}
+
+.container{
+    max-width:1700px;
+    margin:auto;
+}
+
+.header{
+    background:rgba(255,255,255,0.85);
+    backdrop-filter:blur(12px);
+    border-radius:25px;
+    padding:30px;
+    margin-bottom:40px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+    border:1px solid rgba(255,255,255,0.5);
+}
+
+.header h1{
+    text-align:center;
+    color:#4b4b9f;
+    margin-bottom:15px;
+    font-size:2.4rem;
+}
+
+.header p{
+    text-align:center;
+    margin:6px 0;
+    font-size:1rem;
+}
+
+.highlight{
+    color:#6c5ce7;
+    font-weight:600;
+}
+
+.map-title{
+    text-align:center;
+    margin-bottom:30px;
+    font-size:2rem;
+    color:#3d3d8f;
+    font-weight:700;
+}
+
+.synoptic{
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    gap:35px;
+    flex-wrap:wrap;
+}
+
+.central{
+    background:linear-gradient(135deg,#6c5ce7,#8e7dff);
+    color:white;
+    padding:30px;
+    border-radius:20px;
+    min-width:300px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(108,92,231,0.3);
+    animation:float 4s ease-in-out infinite;
+}
+
+.central h2{
+    font-size:1.8rem;
+    margin-bottom:10px;
+}
+
+.branch{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.card{
+    background:white;
+    border-radius:20px;
+    padding:25px;
+    min-width:280px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+    border-left:8px solid #6c5ce7;
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-8px) scale(1.02);
+    box-shadow:0 15px 35px rgba(0,0,0,0.12);
+}
+
+.card h3{
+    color:#5a4fcf;
+    margin-bottom:15px;
+    font-size:1.3rem;
+}
+
+.card ul{
+    padding-left:20px;
+}
+
+.card li{
+    margin:10px 0;
+    line-height:1.5;
+}
+
+.references{
+    margin-top:50px;
+    background:rgba(255,255,255,0.9);
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+.references h2{
+    color:#4b4b9f;
+    margin-bottom:15px;
+}
+
+.references p{
+    margin-bottom:10px;
+    text-align:justify;
+}
+
+.footer{
+    margin-top:40px;
+    text-align:center;
+    font-size:0.95rem;
+    color:#555;
+}
+
+.badge{
+    display:inline-block;
+    margin-top:15px;
+    background:#6c5ce7;
+    color:white;
+    padding:10px 20px;
+    border-radius:50px;
+    font-weight:500;
+    box-shadow:0 5px 15px rgba(108,92,231,0.3);
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(0px);
+    }
+    50%{
+        transform:translateY(-8px);
+    }
+    100%{
+        transform:translateY(0px);
+    }
+}
+
+@media(max-width:900px){
+
+    .synoptic{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .card,
+    .central{
+        width:100%;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h1>📚 Cuadro Sinóptico — Planeación Educativa</h1>
+
+        <p><strong>Doctorado en Ciencias de la Educación</strong></p>
+
+        <p>
+            <span class="highlight">
+            METODOLOGÍA DEL DISEÑO CURRICULAR GQ (11/5/26 - 7/6/26)
+            </span>
+        </p>
+
+        <p>
+            Docente: <strong>Doctora PERLA LUCERO CARRILLO LOPEZ</strong>
+        </p>
+
+        <p>
+            Elaborado por:
+            <strong>Jheyson Eduardo Galvis Valencia</strong>
+        </p>
+
+        <div style="text-align:center;">
+            <span class="badge">
+                ✨ Planeación educativa como eje transformador del aprendizaje ✨
+            </span>
+        </div>
+    </div>
+
+    <div class="map-title">
+        🌟 Estado actual, definición y dimensiones de la planeación educativa 🌟
+    </div>
+
+    <div class="synoptic">
+
+        <div class="branch">
+
+            <div class="card">
+                <h3>📖 Definición</h3>
+                <ul>
+                    <li>Proceso organizado de enseñanza y aprendizaje.</li>
+                    <li>Permite establecer objetivos educativos.</li>
+                    <li>Facilita la toma de decisiones pedagógicas.</li>
+                    <li>Orienta estrategias metodológicas.</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>🎯 Características</h3>
+                <ul>
+                    <li>Anticipación de necesidades.</li>
+                    <li>Flexibilidad educativa.</li>
+                    <li>Adaptabilidad al contexto.</li>
+                    <li>Evaluación permanente.</li>
+                    <li>Organización académica.</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="central">
+            <h2>🧠 Planeación Educativa</h2>
+            <p>
+                Proceso dinámico que organiza, orienta y mejora las prácticas
+                pedagógicas para garantizar una educación de calidad,
+                inclusiva y contextualizada.
+            </p>
+        </div>
+
+        <div class="branch">
+
+            <div class="card">
+                <h3>🌍 Estado Actual</h3>
+                <ul>
+                    <li>Integración de tecnologías digitales.</li>
+                    <li>Educación flexible e híbrida.</li>
+                    <li>Aprendizaje centrado en el estudiante.</li>
+                    <li>Innovación pedagógica constante.</li>
+                    <li>Inclusión y diversidad educativa.</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>📚 Dimensiones</h3>
+                <ul>
+                    <li><strong>Pedagógica:</strong> métodos y didáctica.</li>
+                    <li><strong>Administrativa:</strong> gestión y recursos.</li>
+                    <li><strong>Social:</strong> contexto e inclusión.</li>
+                    <li><strong>Evaluativa:</strong> seguimiento y mejora.</li>
+                </ul>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="references">
+
+        <h2>📑 Referencias APA 7</h2>
+
+        <p>
+            Carriazo, C., Pérez, M., & Gaviria, K. (2020).
+            Planeación educativa como herramienta fundamental en los procesos de enseñanza.
+            Revista de Ciencias Sociales y Educación.
+        </p>
+
+        <p>
+            Fernandes, M., & de Moura, D. (2016).
+            <em>Planejamento da educação no Brasil.</em>
+            Brasil: Editora Acadêmica.
+        </p>
+
+        <p>
+            Constitución Política de Colombia. (1991). Artículo 67.
+            Derecho a la educación.
+            https://www.constitucioncolombia.com/titulo-2/capitulo-2/articulo-67
+        </p>
+
+        <p>
+            Ley 115 de 1994. Ley General de Educación.
+            Ministerio de Educación Nacional.
+            https://www.mineducacion.gov.co/1621/articles-85906_archivo_pdf.pdf
+        </p>
+
+    </div>
+
+    <div class="footer">
+        💜 Diseño académico elaborado con enfoque visual, pedagógico y profesional 💜
+    </div>
+
+</div>
+
+<script>
+
+document.querySelectorAll('.card').forEach(card => {
+
+    card.addEventListener('mouseenter', () => {
+        card.style.transform = 'translateY(-10px) scale(1.03)';
+    });
+
+    card.addEventListener('mouseleave', () => {
+        card.style.transform = 'translateY(0px) scale(1)';
+    });
+
+});
+
+</script>
+
+</body>
+</html>
